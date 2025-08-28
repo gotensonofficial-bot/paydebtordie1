@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PayDebtOrDie.com</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #0d0d0d;
+      color: #f0f0f0;
+    }
+    header {
+      background-color: #111;
+      padding: 1rem 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid #333;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 1.5rem;
+      color: #ff4747;
+      letter-spacing: 1px;
+    }
+    nav a {
+      margin-left: 1rem;
+      color: #f0f0f0;
+      text-decoration: none;
+      transition: color 0.2s;
+    }
+    nav a:hover {
+      color: #ff4747;
+    }
+    main {
+      padding: 2rem;
+      max-width: 800px;
+      margin: auto;
+    }
+    h2 {
+      color: #ff4747;
+      border-bottom: 2px solid #ff4747;
+      padding-bottom: 0.5rem;
+    }
+    ul {
+      list-style: none;
+      padding: 0;
+    }
+    ul li {
+      margin: 0.5rem 0;
+      padding-left: 1rem;
+      position: relative;
+    }
+    ul li::before {
+      content: "☠";
+      position: absolute;
+      left: 0;
+      color: #ff4747;
+    }
+    .important {
+      border-left: 4px solid #ff4747;
+      background: #1a1a1a;
+      padding: 1rem;
+      margin-top: 1rem;
+    }
+    footer {
+      text-align: center;
+      padding: 1rem;
+      border-top: 1px solid #333;
+      margin-top: 2rem;
+      font-size: 0.9rem;
+      color: #aaa;
+    }
+    .hero {
+      text-align: center;
+      margin: 3rem 0;
+    }
+    .hero h2 {
+      font-size: 2rem;
+      margin-bottom: 1rem;
+    }
+    .hero p {
+      font-size: 1.2rem;
+      color: #ccc;
+    }
+    .button {
+      display: inline-block;
+      padding: 0.75rem 1.5rem;
+      margin-top: 1.5rem;
+      background: #ff4747;
+      color: #fff;
+      font-weight: bold;
+      border-radius: 6px;
+      text-decoration: none;
+      transition: background 0.3s;
+    }
+    .button:hover {
+      background: #cc3a3a;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>💀 PayDebtOrDie.com</h1>
+    <nav>
+      <a href="#">Home</a>
+      <a href="#features">Features</a>
+      <a href="#deployment">Deployment</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h2>Welcome to PayDebtOrDie.com</h2>
+      <p>The site where debt meets destiny. ⚡</p>
+      <a href="#features" class="button">Explore Features</a>
+    </section>
+
+    <section id="features">
+      <h2>Features</h2>
+      <ul>
+        <li>About:Blank Cloaking</li>
+        <li>Tab Cloaking</li>
+        <li>Wide collection of apps & games</li>
+        <li>Clean, Easy to use UI</li>
+        <li>Inspect Element</li>
+        <li>Various Themes</li>
+        <li>Password Protection (Optional)</li>
+        <li>Built-in Tab System</li>
+        <li>Now.gg Support</li>
+        <li>Fast Speeds</li>
+        <li>GeForce NOW Support</li>
+      </ul>
+    </section>
+
+    <section id="deployment">
+      <h2>Deployment</h2>
+      <div class="important">
+        <strong>Important:</strong> You <b>cannot</b> deploy to static web hosts, 
+        including Netlify, Cloudflare Pages, and GitHub Pages.
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    © 2025 PayDebtOrDie.com — Live fast. Pay faster.
+  </footer>
+</body>
+</html>
